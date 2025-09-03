@@ -24,6 +24,6 @@ public class Circle extends Shape{
 
     @Override
     public double calculateArea() {
-        return (22/7)*radius*radius;
+        return Math.PI*radius*radius;
     }
 }

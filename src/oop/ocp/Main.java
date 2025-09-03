@@ -13,7 +13,9 @@ public class Main {
         Circle circle1 = new Circle(7);
         System.out.println("circle1.calculateArea(): " + circle1.calculateArea());
 
-
+        //test ellipse
+        Ellipse ellipse1 = new Ellipse(7,1);
+        System.out.println("ellipse1.calculateArea(): " + ellipse1.calculateArea());
 
     }
 }
