@@ -2,25 +2,19 @@ package oop.ocp;
 
 public class Rectangle extends Shape{
 
-    /**********************************************
-    ***************** init setup ******************
-     **********************************************/
+    //init setup
 
     private double width;
     private double height;
 
-    /**********************************************
-     ***************** constructor ******************
-     **********************************************/
+    //constructor
 
     public Rectangle(double width, double height) {
         setWidth(width);
         setHeight(height);
     }
 
-    /**********************************************
-     ***************** setter ******************
-     **********************************************/
+    //setter
 
     public void setWidth(double width) {
         //valid
@@ -32,9 +26,7 @@ public class Rectangle extends Shape{
         this.height = height;
     }
 
-    /**********************************************
-     ***************** inherit ******************
-     **********************************************/
+    //inherit
 
     @Override
     public double calculateArea() {

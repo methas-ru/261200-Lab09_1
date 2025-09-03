@@ -4,7 +4,16 @@ package oop.ocp;
 
 public class Main {
     public static void main(String[] args) {
+
+        //test rectangle
         Rectangle rectangle1 = new Rectangle(2,3);
-        System.out.println(rectangle1.calculateArea());
+        System.out.println("rectangle1.calculateArea(): " + rectangle1.calculateArea());
+
+        //test circle
+        Circle circle1 = new Circle(7);
+        System.out.println("circle1.calculateArea(): " + circle1.calculateArea());
+
+
+
     }
 }
